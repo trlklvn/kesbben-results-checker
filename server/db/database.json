@@ -1,0 +1,111 @@
+{
+  "users": [
+    {
+      "id": "admin",
+      "password": "$2b$10$YWCi1PF.H4TUOCOtsuzo3.Gn3EltY.rmLgb4O4WeivEceiY6Zclea",
+      "name": "Admin User",
+      "role": "admin"
+    },
+    {
+      "id": "Admin",
+      "password": "$2b$10$vP2KALRkjTlVBhqRSlywJy6gDYO4A4.OdT3xBY5S",
+      "name": "ing.emma",
+      "role": "admin"
+    }
+  ],
+  "students": [
+    {
+      "id": "KUC/2023/001",
+      "name": "Kwame Mensah",
+      "program": "BSc. Computer Science",
+      "level": "200",
+      "pin": "1234",
+      "password": "$2b$10$S71s.zSZ5gjgwbBHI5b7lOhNAtDkJWtc.XyMCnFJ7GPVSI0RlzV6."
+    },
+    {
+      "id": "KUC/2023/002",
+      "name": "Ama Serwaa",
+      "program": "BSc. Information Technology",
+      "level": "300",
+      "pin": "5678",
+      "password": "$2b$10$BmKeqml8P7IOIVbA4HEzDOe60hPwlg/PQ6qDO42UGtMGjjx7X2HoC"
+    },
+    {
+      "id": "123456",
+      "name": "Kelvin Manchey",
+      "program": "BSc.Computer Science",
+      "level": "100",
+      "pin": "1234ty",
+      "password": "$2b$10$rzSOx/QgbcWHFdwHssopvO67N2I4C1aJGwTlhLLdkOatwU5mcZCqi"
+    },
+    {
+      "id": "1150222",
+      "name": "Kelvin",
+      "program": "BSc.Computer Science",
+      "level": "100",
+      "password": "$2b$10$LN.r9SY.mFhNK4XvhZ9x4OORjMoBHpgWJqBmxXjbpCOweXhwYQsH."
+    }
+  ],
+  "results": [
+    {
+      "studentId": "KUC/2023/001",
+      "semester": "2023-2024-1",
+      "courses": [
+        {
+          "code": "CS201",
+          "title": "Data Structures",
+          "credits": 3,
+          "score": 85,
+          "grade": "A",
+          "gpa": 4
+        },
+        {
+          "code": "CS203",
+          "title": "Database Systems",
+          "credits": 3,
+          "score": 78,
+          "grade": "B+",
+          "gpa": 3.5
+        }
+      ]
+    },
+    {
+      "studentId": "1150222",
+      "semester": "2025-2026-1",
+      "courses": [
+        {
+          "code": "CS102",
+          "title": "Course 1",
+          "credits": 3,
+          "score": 78,
+          "grade": "B+",
+          "gpa": 3.5
+        },
+        {
+          "code": "CS103",
+          "title": "course 3",
+          "credits": 3,
+          "score": 90,
+          "grade": "A",
+          "gpa": 4
+        },
+        {
+          "code": "CS104",
+          "title": "Course 5",
+          "credits": 3,
+          "score": 81,
+          "grade": "A",
+          "gpa": 4
+        },
+        {
+          "code": "CS106",
+          "title": "Course 6",
+          "credits": 3,
+          "score": 95,
+          "grade": "A",
+          "gpa": 4
+        }
+      ]
+    }
+  ]
+}
