@@ -57,6 +57,8 @@ const LoginForm = ({ onLogin, onSignupClick }) => {
                             value={studentId}
                             onChange={(e) => setStudentId(e.target.value)}
                             placeholder="e.g., KUC/2023/001"
+                            autoCapitalize="none"
+                            autoComplete="username"
                             style={{
                                 width: '100%',
                                 padding: '1rem',

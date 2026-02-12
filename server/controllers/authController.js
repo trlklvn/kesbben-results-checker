@@ -21,14 +21,14 @@ const login = async (req, res) => {
     };
 
     // 1. Check if user is an Admin
-    const admin = db.users.find(u => u.id === id);
+    const admin = db.users.find(u => u.id.toLowerCase() === id.toLowerCase());
     if (admin && await checkPassword(admin, pin)) {
         const token = jwt.sign({ id: admin.id, role: 'admin' }, process.env.JWT_SECRET || 'secret', { expiresIn: '1h' });
         return res.json({ success: true, token, user: { id: admin.id, name: admin.name, role: 'admin' } });
     }
 
     // 2. Check if user is a Student
-    const student = db.students.find(s => s.id === id);
+    const student = db.students.find(s => s.id.toLowerCase() === id.toLowerCase());
     // Logic: use 'password' field if exists, else 'pin' field (though migration unified to 'password')
     // Our migration script hashed 'password' logic.
     // If student has a separate 'pin' field that is NOT the password, we should check 'password'.
